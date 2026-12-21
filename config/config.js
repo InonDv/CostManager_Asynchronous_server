@@ -1,7 +1,3 @@
-// Developers:
-//1. Inon Davidov, id: 206375214
-//2. Orel Shabat, id: 208353389
-
 import mongoose from 'mongoose';
 
 async function connectDB() {
