@@ -1,6 +1,6 @@
 // Developers:
-//1. Inon Davidov, id: 206375214
-//2. Orel Shabat, id: 208353389
+//1. Inon Davidov
+//2. Orel Shabat
 
 import Express from 'express';
 import { getReport, newCostItem } from '../controllers/cost_controller.js';
